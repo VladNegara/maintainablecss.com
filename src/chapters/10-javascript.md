@@ -45,7 +45,7 @@ The trade-off is that this list could grow quickly (or use a mixin). And every t
 If we find ourselves repeating the exact same set of styles for multiple modules, it might be better to use a global state class as follows:
 
 ```
-.g`lobalState-isHidden {
+.globalState-isHidden {
   display: none;
 }
 ```
